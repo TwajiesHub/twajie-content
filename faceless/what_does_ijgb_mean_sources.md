@@ -1,0 +1,6 @@
+# Sources: What does IJGB mean? (faceless40, Lagos in December series, Fri 27 Nov 2026 7 PM WAT)
+- IJGB = "I Just Got Back", nickname for diaspora Nigerians who return (esp. for December holidays) -> Wikipedia 'I.J.G.B.' https://en.wikipedia.org/wiki/I.J.G.B. ; Pulse Nigeria (11 Nov 2025) https://www.pulse.ng/story/ijgb-meaning-2025111111344469892 ; BellaNaija (10 Dec 2013) https://www.bellanaija.com/2013/12/are-you-an-i-just-got-back-ijgb-signs-symptoms-cures-of-the-new-jjc/
+- Name from returnees repeatedly saying "I just got back" when confronted with traffic, heat, power cuts -> The Guardian, Chibundu Onuzo (25 Aug 2013) https://www.theguardian.com/commentisfree/2013/aug/25/africa-arrogant-just-got-back ; BellaNaija (2013: complain about "the heat. The traffic.") ; Wikipedia
+- Older term JJC "Johnny Just Come" for newcomers -> BellaNaija (2013: "In the old days, someone who just came back was known as a 'JJC' aka Johnny Just Come")
+- Caption practical detail: Lagos's main international airport is Murtala Muhammed International (IATA code LOS) in Ikeja -> Wikipedia 'Murtala Muhammed International Airport' ; FAAN (faan.gov.ng)
+- Generic plane/window/baggage/concert clips are tagged "Illustrative stock footage" on screen; airport photos are the real Lagos airport.
