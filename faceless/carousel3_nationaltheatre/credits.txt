@@ -1,0 +1,9 @@
+Photos: all real photos from Wikimedia Commons, credited on each slide. Text overlay = adaptation, shared under the same licence. Fonts: Poppins (OFL). No AI images, no watermarks.
+
+slide1.jpg: "National theatre building.jpg" by Fortsolace, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:National_theatre_building.jpg
+slide2.jpg: "National Theatre Iganmu.jpg" by Juganutt, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:National_Theatre_Iganmu.jpg
+slide3.jpg: "National Arts Theatre, Igammu, Lagos State, Nigeria.jpg" by Pius-Imue Favour (uploader), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:National_Arts_Theatre,_Igammu,_Lagos_State,_Nigeria.jpg
+slide4.jpg: "Varna Palace-of-sport-2015.jpg" by Vyacheslav Babiyak (Вячеслав Бабияк), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Varna_Palace-of-sport-2015.jpg
+slide5.jpg: "National Arts Theatre Iganmu, Lagos.jpg" by Juganutt, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:National_Arts_Theatre_Iganmu,_Lagos.jpg
+slide6.jpg: "National Theatre during Reconstruction.jpg" by Ayorinde Ogundele, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:National_Theatre_during_Reconstruction.jpg
+slide7.jpg: "Clouds, Environs and the National Arts Theatre, Lagos.jpg" by Solasly, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Clouds,_Environs_and_the_National_Arts_Theatre,_Lagos.jpg
