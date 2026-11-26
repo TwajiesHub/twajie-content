@@ -1,0 +1,5 @@
+# Sources: Why is it called Surulere? (faceless39, Fri 27 Nov 2026 7 AM WAT)
+- "Surulere" = Yoruba phrase "patience is rewarded / rewarding" -> Daniel Immerwahr, "The politics of architecture and urbanism in postcolonial Lagos, 1960-1986", Journal of African Cultural Studies 19:2 (2007) https://faculty.wcas.northwestern.edu/daniel-immerwahr/Lagos.pdf ; Independent Nigeria (24 Oct 2024), Surulere LG chairman: "Suru-lere means patience is rewarding" https://independent.ng/surulere-day-celebration-lg-chairman-flags-off-event-scheduled-for-december/ ; waidigbenro.wordpress.com (2025)
+- 1950s slum clearance on Lagos Island (LEDB programme begun 1955, ~70 acres) -> Immerwahr (2007, citing Marris 1962)
+- Displaced residents housed in new mainland estate named Surulere -> Immerwahr (2007: "to house the 'temporarily' displaced Lagosians, the LEDB set up a housing estate far north on the mainland named Surulere"); Independent (2024: area "originally home to people from Lagos Island who relocated")
+- Lagos Island clips are labelled "Lagos Island today" (modern footage of the same place).
