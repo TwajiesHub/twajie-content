@@ -1,0 +1,10 @@
+Photos: all real photos from Wikimedia Commons, credited on each slide. Text overlay = adaptation, shared under the same licence. Fonts: Poppins (OFL). No AI images.
+
+slide1.jpg: "Freedom Park At Lagos, Island, Nigeria.jpg" by Olusola David, Ayibiowu, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Freedom_Park_At_Lagos,_Island,_Nigeria.jpg
+slide2.jpg: "Freedom park lagos.jpg" by Fortsolace, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Freedom_park_lagos.jpg
+slide3.jpg: "Road from broad street to Freedom Park gate 2.jpg" by Olusola David, Ayibiowu, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Road_from_broad_street_to_Freedom_Park_gate_2.jpg
+slide4.jpg: "Images at Freedom Park 01.jpg" by ReoMartins, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Images_at_Freedom_Park_01.jpg
+slide5.jpg: "Images of Freedom Park 70.jpg" by ReoMartins, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Images_of_Freedom_Park_70.jpg
+slide6.jpg: "Images at Freedom Park 08.jpg" by ReoMartins, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Images_at_Freedom_Park_08.jpg
+slide7.jpg: "Images of Freedom Park 20.jpg" by ReoMartins, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Images_of_Freedom_Park_20.jpg
+slide8.jpg: "Freedom Park -Fish Pond.jpg" by Olusola David, Ayibiowu, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) https://commons.wikimedia.org/wiki/File:Freedom_Park_-Fish_Pond.jpg

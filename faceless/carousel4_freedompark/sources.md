@@ -1,0 +1,8 @@
+# Sources: Freedom Park Lagos used to be a prison (carousel4_freedompark, TikTok photo carousel, Sat 28 Nov 2026 1 PM WAT). Checked 27 Nov 2026.
+- S1 Freedom Park = former Her Majesty's Broad Street Prison, Lagos Island -> freedomparklagos.com/about.php ; BBC (15 Aug 2014) https://www.bbc.com/news/world-africa-28418685 ; Wikipedia "Freedom Park, Lagos"
+- S2 First prison 1882, mud walls and grass thatch; opponents of colonial rule kept setting it on fire -> BBC (Theo Lawson quote) ; Wikipedia ; Plot Insider (2026) https://plotinsider.com/lifestyle/freedom-park-in-lagos/
+- S3 Rebuilt 1885 with bricks imported from England for £16,000; £700 on education "that year" (per architect Theo Lawson) -> BBC ; Wikipedia
+- S4 Held Herbert Macaulay, Obafemi Awolowo, Anthony Enahoro, Michael Imoudu -> BBC (Macaulay, Imoudu, Awolowo) ; Wikipedia (all four) ; Guardian Nigeria https://guardian.ng/art/20-years-journey-to-making-of-freedom-park/ (Macaulay, Awolowo, Jakande, Imoudu) ; Plot Insider (Macaulay, Enahoro, Awolowo, Imoudu)
+- S5 Closed 1972 -> Guardian Nigeria. Demolished: BBC says 1976, Wikipedia and Plot Insider say 1979 -> slide says "later that decade (sources say 1976 or 1979)". Dumping ground -> BBC ; Wikipedia ; Guardian
+- S6 Designed by Theo Lawson; opened 1 Oct 2010 for Nigeria's 50th independence anniversary -> freedomparklagos.com ; Wikipedia ; Plot Insider. Food court built as a replica of the old prison block -> Guardian Nigeria
+- S7 (practical, dated) Open daily 11:00-22:00; entry N1,000 adults, N500 under-12s; events priced separately; 1 Hospital Road, Lagos Island -> freedomparklagos.com/visit.php and about.php (checked 27 Nov 2026) ; Plot Insider (2026, same fee and hours)
