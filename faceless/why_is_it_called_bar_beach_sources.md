@@ -1,0 +1,7 @@
+# Sources: Why is it called Bar Beach? (faceless46, loop video, Fri 4 Dec 2026 7 AM WAT). Checked 3 Dec 2026.
+- Name from a sandbar that endangered ships (2 sources): Granta, "Sea Never Dry" https://granta.com/sea-never-dry/ ; Cometonigeria https://www.cometonigeria.com/lagos-bar-beach/ ; Ilana Omo Oodua Canada https://ilanacanadachapter.org/places/lagos-bar-beach/ ; Eko Atlantic Phase I EIA (2012) describes the spit/inlet and dangerous entrance channel https://ead.gov.ng/wp-content/uploads/2017/08/EKO-ATLANTIC-PHASE-I-Final-EIA-Report-Main-Report-October-2012.pdf
+- British stone walls (harbour moles, c.1908-1920s) to keep the channel open; the west mole blocks the sand supply that fed Bar Beach, severe erosion since -> Eko Atlantic EIA (2012); Granta (early 1900s); "Making the Urban Coast" (moles 1908-1920).
+- Eko Atlantic construction began 2008 on reclaimed land at Bar Beach -> Wikipedia "Bar Beach, Lagos"; Current Affairs, "A Private City" (2020); Granta.
+- Families/picnics; "for a time the most popular beach in Nigeria" -> Wikipedia "Bar Beach, Lagos".
+- Deliberately omitted: the 1970s public executions held there (age-appropriate). Note: the 2008 eviction of the community is documented by Current Affairs (2020) and not covered in the video.
+- Media: Wikimedia Commons photos (credited on-screen; CC BY / CC BY-SA); Pixabay videos (generic sea/ship stock, labelled "Stock footage" on screen).
