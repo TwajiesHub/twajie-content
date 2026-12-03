@@ -1,0 +1,9 @@
+# Sources: Nike Art Gallery carousel (carousel6_nikeart, TikTok photo carousel, Fri 4 Dec 2026 1 PM WAT). Checked 3 Dec 2026.
+- Entry free -> Wikipedia "Nike Davies-Okundaye"/gallery section; TravelingNG (16 Oct 2026) https://travelingng.com/nike-art-gallery/ ; iLagosCity https://www.ilagoscity.com/en/que-faire/nike-art-gallery/ ; my.biennale.com https://my.biennale.com/cities/lagos/guide
+- Address (2 Nike Art Gallery Road, Ikate, by Legacy Place, Lekki-Epe Expressway) -> TravelingNG (cites foundation contact page); African Stays https://africanstays.com/inspiration/best-art-galleries-lagos/ . Older listings say 2 Elegushi Road.
+- Scale: five floors (some count four) and ~8,000 pieces in the building -> TravelingNG; African Stays; iLagosCity; Like a Local. CONFLICT: Wikipedia says four floors / 25,000 artworks; Biennale says 20,000+; foundation says ~15,000 across all centres. Slide says "Thousands of works ... estimates vary".
+- Founder: Chief Nike Davies-Okundaye, born 23 May 1951 Ogidi, Kogi State; learned weaving/indigo dyeing from great-grandmother -> Wikipedia; TravelingNG. (Gallery founding year conflicts, 2008 vs 2009, not used.)
+- Adire = resist-dyed indigo cloth, her speciality -> TravelingNG; Wikipedia; African Stays (adire, beadwork).
+- Buying: pieces for sale; gallery arranges overseas shipping -> Wikipedia; TravelingNG ("do not haggle hard" is TravelingNG's advice, labelled as advice).
+- Hours Mon-Sat 10:00-18:00, Sun 13:00-18:00: UNOFFICIAL; foundation publishes none -> my.biennale.com (checked Sep 2026); TravelingNG (Oct 2026); Like a Local. Contact lagos@nikeartfoundation.com (foundation contact page via TravelingNG). Allow ~2 hours -> TravelingNG; iLagosCity (2-3 hours).
+- Photos: Wikimedia Commons, FrankvEck, CC BY-SA 4.0 ("Lagos Lekki Nike Art Gallery Aug 2026"). One similar courtyard photo (IMG_7008) was dropped because a background sign reads "OLUMO", which may be another Nike centre.
